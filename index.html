@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Синие теснины — вымышленный гостевой дом на Алтае. Демо для портфолио</title>
+  <meta name="description" content="Локальное демо сайта вымышленного гостевого дома «Синие теснины» на Алтае. Объект придуман для портфолио, это не оферта и не действующее бронирование.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap&subset=cyrillic,cyrillic-ext,latin" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect fill='%23080c0e' width='64' height='64'/%3E%3Cpath fill='none' stroke='%232cb8b4' stroke-width='3' d='M6 40c8-16 16-16 24 0s16 16 24 0'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      var reduce = false;
+      try { reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
+      var seen = false;
+      try { seen = sessionStorage.getItem("tesniny-intro-seen") === "1"; } catch (e) {}
+      if (!reduce) {
+        document.documentElement.classList.add(seen ? "has-intro-short" : "has-intro");
+        window.setTimeout(function () {
+          if (window.__tesninyMotionReady) return;
+          var root = document.documentElement;
+          root.classList.remove("has-intro", "has-intro-short");
+          document.querySelectorAll("[data-reveal]").forEach(function (el) {
+            el.classList.add("is-in");
+          });
+        }, 3500);
+      }
+    })();
+  </script>
+  <noscript>
+    <style>
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+      .intro { display: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <div class="site-bg" data-site-bg aria-hidden="true">
+    <div class="site-bg__stage">
+      <video class="site-bg__clip is-active" data-scene="river" poster="video/bg-river.jpg" muted loop playsinline preload="none">
+        <source data-src="video/bg-river.webm" type="video/webm">
+        <source data-src="video/bg-river.mp4" type="video/mp4">
+      </video>
+      <video class="site-bg__clip" data-scene="ridges" poster="video/bg-ridges.jpg" muted loop playsinline preload="none">
+        <source data-src="video/bg-ridges.webm" type="video/webm">
+        <source data-src="video/bg-ridges.mp4" type="video/mp4">
+      </video>
+      <video class="site-bg__clip" data-scene="fire" poster="video/bg-fire.jpg" muted loop playsinline preload="none">
+        <source data-src="video/bg-fire.webm" type="video/webm">
+        <source data-src="video/bg-fire.mp4" type="video/mp4">
+      </video>
+      <video class="site-bg__clip" data-scene="stars" poster="video/bg-stars.jpg" muted loop playsinline preload="none">
+        <source data-src="video/bg-stars.webm" type="video/webm">
+        <source data-src="video/bg-stars.mp4" type="video/mp4">
+      </video>
+      <div class="site-bg__still is-active" data-scene="river" style="background-image:url(video/bg-river.jpg)"></div>
+      <div class="site-bg__still" data-scene="ridges" style="background-image:url(video/bg-ridges.jpg)"></div>
+      <div class="site-bg__still" data-scene="fire" style="background-image:url(video/bg-fire.jpg)"></div>
+      <div class="site-bg__still" data-scene="stars" style="background-image:url(video/bg-stars.jpg)"></div>
+    </div>
+    <div class="site-bg__grade"></div>
+    <div class="aurora">
+      <span class="aurora__wash"></span>
+      <span class="aurora__blob aurora__blob--teal"></span>
+      <span class="aurora__blob aurora__blob--gold"></span>
+      <span class="aurora__blob aurora__blob--magenta"></span>
+      <span class="aurora__blob aurora__blob--indigo"></span>
+      <span class="aurora__blob aurora__blob--river"></span>
+      <span class="aurora__blob aurora__blob--amber"></span>
+    </div>
+  </div>
+
+  <a class="skip" href="#content">К содержанию</a>
+
+  <div class="intro" data-intro aria-hidden="true">
+    <p class="intro__title">Синие <em>теснины</em></p>
+    <button type="button" class="intro__skip" data-intro-skip>Пропустить</button>
+  </div>
+
+  <div class="page">
+    <div class="demo-ribbon">Это демо-сайт вымышленного объекта для портфолио. Бронирование не проводится, это не оферта.</div>
+
+    <header class="nav" id="nav">
+      <a class="logo" href="#top">
+        <strong>Синие теснины</strong>
+        <span>вымышленный дом · Алтай</span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-nav-toggle>
+        <span></span>
+        <span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Меню</span>
+      </button>
+      <ul class="nav__links" id="menu">
+        <li><a href="#about">О доме</a></li>
+        <li><a href="#gallery">Фото</a></li>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#prices">Цены</a></li>
+        <li><a href="#booking">Календарь</a></li>
+        <li><a href="#contacts">Написать хозяину</a></li>
+      </ul>
+    </header>
+
+    <main id="content">
+      <section class="hero" id="top" data-bg="river">
+        <div class="hero__media" data-parallax="0.2">
+          <img src="images/facade.jpg" alt="Деревянный дом на каменном цоколе над бирюзовой горной рекой, вымышленное урочище Янтарный плёс">
+          <div class="hero__shade"></div>
+        </div>
+        <div class="hero__content">
+          <p class="eyebrow" data-reveal>Горный Алтай · вымышленное урочище</p>
+          <h1 data-reveal>Синие <em>теснины</em></h1>
+          <p class="hero__lead" data-reveal>Дом над бирюзовой водой: шесть гостей, камин, баня и терраса, где река уходит в узкое каменистое ущелье. Объект придуман для этого демо.</p>
+          <div class="hero__actions" data-reveal>
+            <a class="btn btn--solid" href="#booking">Выбрать даты</a>
+            <a class="btn" href="#about">Смотреть дом</a>
+          </div>
+        </div>
+        <p class="hero__meta" data-reveal>от <strong>28 000 ₽</strong> сутки дома</p>
+      </section>
+
+      <section class="section" id="about" data-bg="ridges">
+        <div class="wrap about">
+          <div class="about__text" data-reveal-group>
+            <p class="kicker" data-reveal>О доме</p>
+            <h2 data-reveal>Тишина ущелья и свет лиственницы</h2>
+            <p class="lede" data-reveal>«Синие теснины» стоят на высоком берегу вымышленной долины Янтарный плёс — придуманного угла Горного Алтая, в нескольких часах пути от Горно-Алтайска. Место звучит как Алтай, но не указывает на существующую усадьбу и не совпадает с чужим адресом.</p>
+            <p data-reveal>Дом снимается целиком. Внутри — гостиная с камином из серо-голубого сланца и панорамным окном на реку, спальня с резным изголовьем, обеденный стол на живом срезе лиственницы. С террасы открывается узкое русло цвета горной бирюзы; рядом — баня и купель. Вечером зажигается огонь в каменной чаше.</p>
+            <p data-reveal>Легенда проста: хозяева выбрали этот берег за цвет воды между сизыми скалами и за то, как весной по склонам вспыхивает маральник. Всё, что вы читаете на этой странице, — вымысел для портфолио. Живых списаний и настоящей брони здесь нет.</p>
+            <dl class="about__facts" data-reveal>
+              <div>
+                <dt>Гостей</dt>
+                <dd>до 6</dd>
+              </div>
+              <div>
+                <dt>Заезд</dt>
+                <dd>от 2 ночей</dd>
+              </div>
+              <div>
+                <dt>Дом</dt>
+                <dd>целиком</dd>
+              </div>
+            </dl>
+          </div>
+          <figure class="about__photo" data-reveal>
+            <div class="parallax-frame" data-parallax="0.12">
+              <img src="images/nature-river.jpg" alt="Бирюзовая горная река в узком каменистом ущелье, лиственницы и пики на горизонте">
+            </div>
+            <figcaption>Долина Синей теснины · вымысел</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="gallery" data-bg="fire">
+        <div class="wrap">
+          <div class="gallery-head" data-reveal-group>
+            <div>
+              <p class="kicker" data-reveal>Фото</p>
+              <h2 data-reveal>Дом, река и вечерний огонь</h2>
+            </div>
+            <p class="lede" style="margin:0" data-reveal>Снимки созданы для этого демо, в едином стиле Алтая. На кадрах никого нет: только дерево, камень, вода и свет.</p>
+          </div>
+          <div class="mosaic" data-reveal-group>
+            <a href="images/interior-living.jpg" data-lightbox data-reveal title="Гостиная с камином">
+              <span class="parallax-frame" data-parallax="0.1"><img src="images/interior-living.jpg" alt="Гостиная с камином из сланца, льняными диванами и видом на реку"></span>
+              <figcaption>Гостиная с камином</figcaption>
+            </a>
+            <a href="images/interior-bedroom.jpg" data-lightbox data-reveal title="Спальня с видом на ущелье">
+              <span class="parallax-frame" data-parallax="0.07"><img src="images/interior-bedroom.jpg" alt="Спальня с льняным бельём, тёплым светом и окном на горы и реку"></span>
+              <figcaption>Спальня</figcaption>
+            </a>
+            <a href="images/interior-dining.jpg" data-lightbox data-reveal title="Обеденный стол на срезе лиственницы">
+              <span class="parallax-frame" data-parallax="0.14"><img src="images/interior-dining.jpg" alt="Обеденный стол из лиственницы на фоне сумеречных гор"></span>
+              <figcaption>Стол у окна</figcaption>
+            </a>
+            <a href="images/banya-terrace.jpg" data-lightbox data-reveal title="Баня и купель на террасе">
+              <span class="parallax-frame" data-parallax="0.08"><img src="images/banya-terrace.jpg" alt="Деревянная баня и купель на террасе над бирюзовой рекой"></span>
+              <figcaption>Баня и купель</figcaption>
+            </a>
+            <a href="images/nature-maralnik.jpg" data-lightbox data-reveal title="Маральник и лиственницы">
+              <span class="parallax-frame" data-parallax="0.12"><img src="images/nature-maralnik.jpg" alt="Цветущий маральник, лиственницы и бирюзовая река в долине"></span>
+              <figcaption>Маральник</figcaption>
+            </a>
+          </div>
+          <p style="margin-top:14px">
+            <a href="images/evening-fire.jpg" data-lightbox title="Вечерний огонь на террасе">Ещё кадр: вечерний огонь на террасе</a>
+            ·
+            <a href="images/facade.jpg" data-lightbox title="Фасад дома над рекой">фасад дома</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="services" data-bg="fire">
+        <div class="wrap">
+          <p class="kicker" data-reveal>Услуги</p>
+          <h2 data-reveal>Что входит в пребывание</h2>
+          <p class="lede" data-reveal>Дом отдаётся одной компании. Ниже — то, чем можно пользоваться на месте. Это описание демо-объекта, а не публичная оферта.</p>
+          <div class="services-grid" data-icon-stage data-reveal-group>
+            <article class="service" data-reveal>
+              <div class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 20V10l8-6 8 6v10H4z"/><path d="M9 20v-6h6v6"/></svg>
+              </div>
+              <h3>Дом целиком</h3>
+              <p>Гостиная, спальня, кухня-столовая и терраса. Постель, полотенца, дрова для камина уже на месте.</p>
+            </article>
+            <article class="service" data-reveal>
+              <div class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 20h14M7 20V10a5 5 0 0 1 10 0v10"/><path d="M4 10h16"/></svg>
+              </div>
+              <h3>Баня и купель</h3>
+              <p>Два часа бани в сутки входят в проживание. Дополнительный час — 2 500 ₽. Купель на террасе с видом на реку.</p>
+            </article>
+            <article class="service" data-reveal>
+              <div class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 19c-5 0-8-3-8-7 3 0 5-2 6-5 3 6 10 5 10 10 0 1.5-1.5 2-8 2z"/><path d="M9 9c.5-2 2-4 3-5"/></svg>
+              </div>
+              <h3>Вечерний огонь</h3>
+              <p>Каменная чаша на террасе и запас дров на каждый вечер заезда. Небо над ущельем обычно очень тёмное.</p>
+            </article>
+            <article class="service" data-reveal>
+              <div class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 15c4-6 7-6 9 0s6 6 9 0"/><path d="M4 19h16"/></svg>
+              </div>
+              <h3>Тропа к теснине</h3>
+              <p>Короткая прогулка к смотровой над узким местом реки. Карту тропы оставляем в доме, маршрут несложный.</p>
+            </article>
+            <article class="service" data-reveal>
+              <div class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 13h16v6H4z"/><path d="M7 13V9h10v4"/><path d="M9 17h.01M15 17h.01"/></svg>
+              </div>
+              <h3>Завтрак-корзина</h3>
+              <p>По желанию: мёд, выпечка, горные травы и яйца — 1 800 ₽ на двоих за каждое утро. Собирается к выбранным датам.</p>
+            </article>
+            <article class="service" data-reveal>
+              <div class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="10" width="18" height="8" rx="2"/><path d="M5 10V8h4v2M16 14h2"/></svg>
+              </div>
+              <h3>Трансфер</h3>
+              <p>Встреча в Горно-Алтайске по договорённости: 8 500 ₽ в одну сторону на весь экипаж. Время в пути зависит от дороги.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="prices" data-bg="stars">
+        <div class="wrap">
+          <p class="kicker" data-reveal>Цены</p>
+          <h2 data-reveal>Демо-стоимость дома</h2>
+          <p class="lede" data-reveal>Цена считается по ночам: будни, пятница–суббота и праздничные даты. Цифры ниже нужны, чтобы календарь показал сумму. Это не оферта.</p>
+          <div class="prices" data-prices>
+            <p class="prices__label" data-reveal>Ночь в доме, до 6 гостей</p>
+            <div class="prices__main">
+            <article class="pcard" data-pcard style="--i:0">
+              <h3 class="pcard__title">Будни</h3>
+              <p class="pcard__when">ночь с воскресенья на понедельник — с четверга на пятницу</p>
+              <p class="pcard__sum"><span data-count="28000">28 000 ₽</span></p>
+            </article>
+            <article class="pcard pcard--feat" data-pcard style="--i:1">
+              <h3 class="pcard__title">Пятница и суббота</h3>
+              <p class="pcard__when">ночь с пятницы и ночь с субботы</p>
+              <p class="pcard__sum"><span data-count="34000">34 000 ₽</span></p>
+            </article>
+            <article class="pcard" data-pcard style="--i:2">
+              <h3 class="pcard__title">Праздничные даты</h3>
+              <p class="pcard__when">31 декабря и ночи с 1 по 8 января</p>
+              <p class="pcard__sum"><span data-count="38000">38 000 ₽</span></p>
+            </article>
+            </div>
+            <div class="prices__extras">
+            <article class="pextra" data-pcard style="--i:3">
+              <span class="pextra__icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 16h22v3a7 7 0 0 1-7 7h-8a7 7 0 0 1-7-7v-3zM9 26l-1 3M23 26l1 3M11 11c0-2 2-2 2-4M16 11c0-2 2-2 2-4M21 11c0-2 2-2 2-4"/></svg></span>
+              <div class="pextra__text"><h3>Баня сверх двух часов</h3><p>дополнительный час</p></div>
+              <p class="pextra__sum"><span data-count="2500">2 500 ₽</span></p>
+            </article>
+            <article class="pextra" data-pcard style="--i:4">
+              <span class="pextra__icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 13h24l-2.5 12.5a2 2 0 0 1-2 1.5h-15a2 2 0 0 1-2-1.5L4 13zM10 13l5-8M22 13l-5-8M12 18v5M16 18v5M20 18v5"/></svg></span>
+              <div class="pextra__text"><h3>Завтрак-корзина</h3><p>на двоих, за каждое утро</p></div>
+              <p class="pextra__sum"><span data-count="1800">1 800 ₽</span></p>
+            </article>
+            <article class="pextra" data-pcard style="--i:5">
+              <span class="pextra__icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 20v-4l3-6h16l3 6v4M5 20h22M5 20v4h4v-2M27 20v4h-4v-2M9 16h14"/><circle cx="10" cy="20" r="0.8"/><circle cx="22" cy="20" r="0.8"/></svg></span>
+              <div class="pextra__text"><h3>Трансфер</h3><p>Горно-Алтайск — дом, в одну сторону</p></div>
+              <p class="pextra__sum"><span data-count="8500">8 500 ₽</span></p>
+            </article>
+            </div>
+          </div>
+          <p class="note" data-reveal>Минимум две ночи. Для подтверждения дат вносится предоплата 30% от проживания, она учитывается в расчёте. Залог за сохранность дома обсуждается отдельно и возвращается после заезда, если всё в порядке. Калькулятор на странице только имитирует заявку и ничего не списывает.</p>
+        </div>
+      </section>
+
+      <section class="section" id="booking" data-bg="stars">
+        <div class="wrap">
+          <p class="kicker" data-reveal>Календарь брони</p>
+          <h2 data-reveal>Выберите заезд и выезд</h2>
+          <p class="lede" data-reveal>Занятые ночи отмечены штриховкой и недоступны для проживания. Сумма считается сразу. Заявка остаётся на этой странице: письма и платежи никуда не уходят.</p>
+          <div class="booking" style="margin-top:36px" data-reveal-group>
+            <div class="calendar-card" data-reveal>
+              <div class="cal-toolbar">
+                <button class="cal-nav" type="button" data-cal-prev aria-label="Предыдущий месяц">‹</button>
+                <h3 data-cal-title>Декабрь 2026</h3>
+                <button class="cal-nav" type="button" data-cal-next aria-label="Следующий месяц">›</button>
+              </div>
+              <div class="cal-weekdays" aria-hidden="true">
+                <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+              </div>
+              <div class="cal-grid" data-cal-grid role="grid" aria-label="Календарь занятости"></div>
+              <div class="legend">
+                <span><i class="swatch swatch--free"></i>свободно</span>
+                <span><i class="swatch swatch--booked"></i>занятая ночь</span>
+                <span><i class="swatch swatch--pick"></i>ваш заезд и выезд</span>
+              </div>
+              <p class="cal-error" data-cal-error role="status"></p>
+            </div>
+            <div class="quote-card" data-reveal>
+              <h3>Расчёт</h3>
+              <p class="dates-readout" data-dates-readout>Отметьте день заезда, затем день выезда. Минимум две ночи.</p>
+              <ul class="quote-lines" data-quote-lines></ul>
+              <div class="quote-total"><span>Итого</span><strong data-quote-total>— ₽</strong></div>
+              <div class="extras">
+                <label><input type="checkbox" name="breakfast" data-extra="breakfast"> Завтрак-корзина на двоих, 1 800 ₽ за утро</label>
+                <label><input type="checkbox" name="transfer" data-extra="transfer"> Трансфер в одну сторону, 8 500 ₽</label>
+                <label>Дополнительные часы бани
+                  <select name="extraBathHours" data-extra="extraBathHours">
+                    <option value="0">не нужны</option>
+                    <option value="1">+1 час · 2 500 ₽</option>
+                    <option value="2">+2 часа · 5 000 ₽</option>
+                    <option value="3">+3 часа · 7 500 ₽</option>
+                  </select>
+                </label>
+              </div>
+              <form class="form" id="demo-form" novalidate>
+                <input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться" required>
+                <input type="text" name="guests" inputmode="numeric" placeholder="Число гостей, до 6" required>
+                <textarea name="message" placeholder="Пожелания к заезду (необязательно)"></textarea>
+                <button class="btn btn--solid" type="submit">Отправить демо-заявку</button>
+              </form>
+              <div class="confirm" data-confirm id="demo-confirm">
+                <h4>Заявка осталась на странице</h4>
+                <p data-confirm-text></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contacts" data-bg="stars">
+        <div class="wrap contacts-grid">
+          <div>
+            <p class="kicker" data-reveal>Написать хозяину</p>
+            <h2 data-reveal>Демо-контакты для макета</h2>
+            <p class="lede" data-reveal>Ссылки ниже вымышленные. Это не рабочие аккаунты, писать туда не нужно — так на сайте просто выглядят кнопки мессенджеров.</p>
+            <div class="contact-list" data-icon-stage data-reveal-group>
+              <a class="contact" data-reveal href="https://t.me/sinie_tesniny_demo" rel="nofollow noopener">
+                <div class="icon-bubble" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M21 5 3 11.5l6 2L17 8l-6 7 8 5 2-15z"/></svg>
+                </div>
+                <div>
+                  <strong>Telegram</strong>
+                  <span>https://t.me/sinie_tesniny_demo · демо</span>
+                </div>
+              </a>
+              <a class="contact" data-reveal href="https://wa.me/70000000001" rel="nofollow noopener">
+                <div class="icon-bubble" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M5 20l1.5-4A8 8 0 1 1 20 12a8 8 0 0 1-11 7.4L5 20z"/><path d="M9.2 9.5c.2-.5.3-1 1-.8l.8.2c.3.1.4.4.5.7l.3 1c.1.3 0 .6-.3.8l-.6.5c.6 1.1 1.5 2 2.7 2.6l.5-.6c.2-.3.5-.4.8-.3l1 .3c.3.1.6.2.7.5l.2.8c.1.7-.3.8-.8 1-1.8.5-4.6-.2-6.6-2.2S8.7 11.3 9.2 9.5z"/></svg>
+                </div>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <span>https://wa.me/70000000001 · +7 000 000-00-01 · демо</span>
+                </div>
+              </a>
+              <a class="contact" data-reveal href="https://max.ru/sinie_tesniny_demo" rel="nofollow noopener">
+                <div class="icon-bubble" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8 13.5c1.2 1.4 2.6 2 4 2s2.8-.6 4-2"/><circle cx="9.5" cy="10" r="0.8" fill="currentColor" stroke="none"/><circle cx="14.5" cy="10" r="0.8" fill="currentColor" stroke="none"/></svg>
+                </div>
+                <div>
+                  <strong>Max</strong>
+                  <span>https://max.ru/sinie_tesniny_demo · демо</span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <figure class="contacts__photo" data-reveal>
+            <div class="parallax-frame" data-parallax="0.09">
+              <img src="images/evening-fire.jpg" alt="Вечерний костёр на деревянной террасе, пустые кресла и река в синих сумерках">
+            </div>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" data-reveal data-bg="stars">
+      <div class="wrap">
+        <p>«Синие теснины» — вымышленный гостевой дом. Эта страница собрана как демо для портфолио и не является офертой. Даты занятости учебные, заявка никуда не отправляется, оплата не подключается.</p>
+        <p class="author">Алещанов Дмитрий</p>
+      </div>
+    </footer>
+  </div>
+
+  <div class="lightbox" data-lightbox-ui hidden>
+    <button type="button" data-lightbox-close aria-label="Закрыть">×</button>
+    <div class="lightbox__frame">
+      <img alt="">
+    </div>
+  </div>
+
+  <script src="js/calendar.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
